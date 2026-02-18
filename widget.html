@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<style>
+  body, html { margin: 0; padding: 0; height: 100vh; width: 100vw; overflow: hidden; background-color: #0f0f0f; }
+  .tradingview-widget-container { height: 100% !important; width: 100% !important; }
+</style>
+</head>
+<body>
+<div class="tradingview-widget-container">
+  <div class="tradingview-widget-container__widget"></div>
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js" async>
+  {
+  "colorTheme": "dark",
+  "dateRange": "12M",
+  "locale": "en",
+  "largeChartUrl": "",
+  "isTransparent": false,
+  "showFloatingTooltip": false,
+  "width": "100%",
+  "height": "100%",
+  "tabs": [
+    {
+      "title": "Shipping",
+      "symbols": [
+        { "s": "INDEX:BDI" },
+        { "s": "OMXCOP:DSV" },
+        { "s": "OMXCOP:MAERSK_B" },
+        { "s": "XETR:HLAG" },
+        { "s": "TSE:9101" },
+        { "s": "TSE:9104" },
+        { "s": "TSE:9107" }
+      ]
+    },
+    {
+      "title": "Crypto",
+      "symbols": [
+        { "s": "BINANCE:BTCUSDT" },
+        { "s": "BINANCE:ETHUSDT" },
+        { "s": "BINANCE:SOLUSDT" },
+        { "s": "BINANCE:XRPUSDT" }
+      ]
+    },
+    {
+      "title": "Banca & PE",
+      "symbols": [
+        { "s": "AMEX:XLF" },
+        { "s": "NYSE:JPM" },
+        { "s": "BME:SAN" },
+        { "s": "BET:DEUTSCHEBANK" },
+        { "s": "NYSE:BAC" },
+        { "s": "NYSE:GS" },
+        { "s": "NYSE:BX" },
+        { "s": "NYSE:KKR" }
+      ]
+    },
+    {
+      "title": "Commodities",
+      "symbols": [
+        { "s": "TVC:UKOIL" },
+        { "s": "TVC:USOIL" },
+        { "s": "TVC:GOLD" }
+      ]
+    }
+  ],
+  "showSymbolLogo": true,
+  "showChart": true
+}
+  </script>
+</div>
+</body>
+</html>
